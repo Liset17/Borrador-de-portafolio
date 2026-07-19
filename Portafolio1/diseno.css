@@ -1,0 +1,111 @@
+
+*{
+background-color: rgb(152, 152, 220);
+}
+
+
+.inicio {
+    background-color: rgb(204,159,39);
+    background-color:;
+    margin: 30px;
+    /* Quita espacios por defecto */
+    padding: 0;
+    overflow-x: hidden;
+    /* Evita scroll horizontal si algo se sale */
+}
+
+.barra {
+    margin-top: 40px;
+    margin: 20px;
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    /* Ocupa todo el ancho */
+    padding: 10px 0;
+    z-index: 1000;
+
+
+}
+
+.lista {
+  background-color: hex #CC4E27;
+    list-style: none;
+    /* Quita las bolitas */
+    padding: 15px;
+    /* Quita el espacio extra de la lista */
+    margin top: -50px;
+    display: flex;
+    /*  pone los <li> en fila */
+    gap: 56px;
+    /* Espacio entre cada enlace */
+}
+
+.lista a {
+
+    text-decoration: none;
+    /* Quita subrayado */
+    color: rgb(0, 0, 0);
+      text-align: center;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    /*texto en negrita*/
+    transition: color 0.3s;
+    /* animación suave */
+}
+
+.lista a:hover {
+    color: aliceblue;
+    background-color: rgba(114, 18, 138, 0.788);
+    /* Color más oscuro al pasar el mouse */
+    transform: scale(1.05);
+    /* Pequeño aumento de tamaño */
+    box-shadow: 0 5px 10px rgba(255, 255, 255, 0.935);
+    /* Sombra al pasar el mouse */
+}
+
+
+
+
+.img1 {
+    max-width: 100%;
+    height: auto;
+margin-left: 500px;
+
+}
+
+.iconos {
+    background-color: #d9866d;
+
+}
+
+
+
+
+
+
+
+
+.infoperso{
+background-color: rgba(206, 114, 22, 0.739);
+    
+}
+
+.conocimientos{
+    background-color: rgb(212, 134, 163);
+}
+
+.formularuio{
+    background-color: gainsboro;
+
+}
+
+.redes{
+    background-color:rgb(128, 42, 86) ;
+    color: azure;
+}
+
+.pie{
+    background-color: #cc4d27cf;
+
+}

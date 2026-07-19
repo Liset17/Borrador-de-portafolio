@@ -1,0 +1,42 @@
+
+body{
+ background: rgba(0, 0, 0, 0.851);
+ color: aliceblue;
+}
+
+.menu{
+    background-color: rgb(76, 76, 76);
+    margin: 3px;
+    border: 2px solid rgb(0, 102, 255);
+    border-top: 1px solid rgb(50, 98, 11);/*Borde superior*/
+    border-left: 2px solid rgb(127, 187, 15);/*Borde izquierdo*/
+    color: rgb(240, 240, 93);/*Color de letra*/
+    
+}
+
+.caja1 input{ /* asi seleccionamos el nombre de la clase + el tipo, en este caso input*/
+    margin: 5px; /*SEPARACION ENTRE CAJA DE EMAIL Y CLAVE*/
+    padding: 6px 9px ;
+    border: 2px solid rgb(0, 102, 255); /*Se usa none Para ocultar el borde*/
+    background: rgb(237, 237, 237);
+}
+
+.caja2 input{
+    margin:  5px; /*SEPARACION ENTRE CAJA DE EMAIL Y CLAVE*/
+    padding: 6px 9px ;
+    border: none;
+    border-top: 1px solid rgb(50, 98, 11);/*Borde superior*/
+    background: transparent;/*efecto transparente*/
+    border-left: 2px solid rgb(127, 187, 15);/*Borde izquierdo*/
+    color: rgb(148, 179, 116);/*Color de letra*/
+}
+
+.caja3 input{
+    margin: 5px; /*SEPARACION ENTRE CAJA DE EMAIL Y CLAVE*/
+    padding: 6px 9px ;
+    border: none;
+    border-bottom: 2px solid rgb(99, 22, 22);/*Borde inferior*/
+    background: transparent;/*efecto transparente*/
+    border-radius: 7px;/*redondeo de las puntas de la linea inferior*/
+    color: chartreuse;/*Color de letra*/
+}

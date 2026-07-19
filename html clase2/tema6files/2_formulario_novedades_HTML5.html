@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de input incorporados por HTML5</title>
+</head>
+
+<body>
+    <h1>Ejemplo de input incorporados por HTML5</h1>
+    <p>El DOCTYPE de este documento es el propio de HTML5</p>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+        <fieldset>
+            <legend>Novedades de HTML5</legend>
+            <label for="color">Elija su color favorito:</label>
+            <input type="color" name="color" id="color" value="#00FF00"><br>
+
+            <label for="fecha">Introduzca su fecha de nacimiento</label>
+            <input type="date" name="fecha" id="fecha" max="2009-12-31" min="2009-12-01"><br>
+            <span>(Podemos restringir el rango de fechas con los atributos min y max)</span>
+            <br><br>
+            <label for="fecha_hora">Introduzca fecha y hora de su cita:</label>
+            <input type="datetime-local" name="fecha_hora" id="fecha_hora"><br>
+            <br>
+            <label>Introduzca un email:</label>
+            <input type="email" name="email" id="email" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$"><br><br>
+
+            <label for="mes">Mes de inicio de curso:</label>
+            <input type="month" name="mes" id="mes"><br><br>
+            <label for="edad">Edad</label>
+            <input type="number" name="edad" id="edad" min="18" max="36" step="2"><br><br>
+            (Cifra entre 18 y 36 salto de 2)<br><br>
+
+            <label for="Volumen">Volumen de sonido</label>
+            <input type="range" name="volumen" id="volumen"><br><br>
+
+            <label for="disk_c">Uso del disco C:</label>
+            <meter id="disk_c" value="80" min="0" max="100"></meter><br><br>
+
+            <label for="file">Progreso de subida:</label>
+            <progress id="file" value="20" max="100"> 32% </progress>
+        </fieldset>
+        <br><br><br>
+
+
+
+
+        <fieldset>
+            <legend>Elementos comunes entre XHTML y HTML5</legend>
+
+
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" name="nombre" id="nombre" size="20" maxlength="10" value=""
+                placeholder="sugerido..."><br />
+
+
+
+
+            <label for="nombre_lectura">Nombre SOLO LECTURA:</label>
+            <input type="text" name="nombre_lectura" id="nombre_lectura" size="15" value="NO TOCAR" disabled><br />
+
+
+
+
+
+            <label for="passowrd">Password:</label>
+            <input type="password" name="password" id="password" size="20" maxlength="10" value=""
+                placeholder="contraseña..."><br /><div class=""></div>
+
+            <span>Puestos de trabajo buscados:</span><br />
+            <input type="checkbox" name="puesto_directivo" value="direccion" id="puesto_directivo" checked>
+            <label for="puesto_directivo">Directivo</label><br />
+
+            <input type="checkbox" name="puesto_tecnico" value="tecnico" id="puesto_tecnico">
+            <label for="puesto_tecnico">T&eacute;cnico</label><br />
+
+            <input type="checkbox" name="puesto_empleado" value="empleado" id="puesto_empleado"><label
+                for="puesto_empleado">Empleado</label><br />
+            <br />
+
+            <span>¿Quieres recibir emails de nuestro site?</span><br />
+            <input type="radio" name="comunicaciones" id="comunicaciones_SI" value="si" checked>
+            <label for="comunicaciones_SI">SI (Aparece seleccionada por
+                defecto)</label><br />
+            <input type="radio" name="comunicaciones" id="comunicaciones_NO" value="no"><label
+                for="comunicaciones_NO">NO</label><br />
+
+            <label for="curriculum">Adjunte su curr&iacute;culum:</label><br />
+            <!--El uso de este tipo de input nos obliga a declarar en el form el atributo-->
+            <!--enctype="multipart/form-data" NO FUNCIONARÁ SI NO SE DECLARA ASÍ-->
+            <input type="file" name="curriculum" id="curriculum"><br />
+
+            <input type="hidden" name="oculto" id="oculto" value="OCULTO"><br />
+
+            <span>Definimos un bot&oacute;n con imagen asociada:</span><br />
+            <input type="image" src="img/favicon.ico" alt="Enviar"><br />
+
+            <input type="button" value="Bot&oacute;n gen&eacute;rico"><br />
+
+
+            <input type="submit" value="Enviar Formulario">
+            <input type="reset" value="Resetear Formulario">
+
+
+            
+        </fieldset>
+
+    </form>
+
+
+</body>
+
+</html>

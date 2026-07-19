@@ -1,0 +1,46 @@
+@color-fondo: white;
+@tamano-banner:20px;
+
+body{
+    background-color: @color-fondo;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+header{
+    height: @tamano-banner*5;
+}
+
+//para formar un mixin o agrupamientos en hojas de estilos es con un . punto y luego se le asigna un nombre
+.formato-cabecera() {
+    background-color: steelblue;
+    color: white;
+    text-align: center;
+}
+
+//mixin con parametros
+.format2-header(@radio: 10px){
+border-radius: @radio;
+border: 2px solid black;
+}
+
+.clase{
+    .formato-cabecera();
+    .format2-header(20px)
+}
+
+.menu{
+    background-color: aliceblue;
+    pad: 10px;
+
+    a{
+        text-decoration: none;
+        color: black;
+        margin: 0 10px;
+    }
+
+    &:hover{
+        background-color: gray;
+    }
+
+}
+

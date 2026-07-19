@@ -1,0 +1,31 @@
+$primary-color:green ; //variable
+
+@import "./footer";//se importo footer a otra pagina y se usa este comando para que sigan las funciones establecidas a footer
+
+@mixin nombre-variable{
+    background-color:rosybrown;
+    padding: 10px;
+    text-align: center;
+}
+
+body{
+    background: rgb(130, 137, 30);
+}
+
+
+h1{
+    @include nombre-variable;
+    background-color:rgb(62, 87, 62)s ;
+    color: antiquewhite;
+}
+
+h2{
+    background-color: $primary-color;
+}
+
+p{
+    background-color: rgb(145, 131, 131);
+  
+}
+
+

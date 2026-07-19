@@ -1,0 +1,305 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background: rgb(209, 198, 236);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#container {
+    width: 70%;
+    margin: 0px auto;
+    border: 2px solid black;
+}
+
+header {
+    background-color: rgba(0, 132, 132, 0.345);
+    height: 100px;
+    width: 100%;
+    margin: 0px;
+    text-align: center;
+    /*Alinea al centro de la pagina HORIZONTAL*/
+    line-height: 100px;
+    /*Alinea al centro de la pagina vertical*/
+    border-bottom: 2px dashed palevioletred;
+    color: rgb(58, 43, 226);
+}
+
+nav{
+    background: rgba(255, 160, 122, 0.527);
+    height: 50px;
+    border bottom: 1px solid palevioletred;
+}
+
+nav ul li {
+    float: left;
+    list-style: none;/*Quita el estilo de la lista*/
+    margin: 10px;
+}
+
+
+.clearfix{
+    clear: both; /*Ayuda a la separacion  de la lista con contenido inferior*/
+}
+
+#content{
+    float: left;
+    width: 80%;
+    background: green;
+}
+
+aside{
+    float: left;
+    width: 20%;
+    background: orangered;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.bloque1 {
+    background-color: rgb(251, 163, 163);
+    width: 298px;
+    margin: auto;
+    text-align: center;
+    /*Alineacion central del texto*/
+}
+
+.bloque1 {
+    /*Bordes*/
+    border: 6px solid rgb(43, 5, 149);
+    /*Tamano de borde general agg  tamano, 
+solides de color y color, todo en una linea sin comas*/
+}
+
+.bloque2 {
+    background-color: rgb(219, 255, 91);
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    /*Alineacion central del texto*/
+}
+
+.bloque2 {
+    /*Bordes*/
+    border-width: 2px;
+    /*Tamano de borde*/
+    border-color: rgb(226, 83, 43);
+    border-style: dashed;
+}
+
+.bloque3 {
+    background-color: rgb(91, 228, 255);
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    /*Alineacion central del texto*/
+}
+
+.bloque3 {
+    /*Bordes*/
+    border-width: 9px;
+    /*Tamano de borde*/
+    border-color: rgb(83, 10, 218);
+    border-style: groove;
+}
+
+.bloque4 {
+    background-color: rgb(209, 211, 204);
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    /*Alineacion central del texto*/
+}
+
+.bloque4 {
+    /*Bordes*/
+    border-width: 6px;
+    /*Tamano de borde*/
+    border-color: rgb(43, 226, 86);
+    border-style: double;
+}
+
+.bloque5 {
+    background-color: rgb(103, 236, 194);
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    /*Alineacion central del texto*/
+}
+
+.bloque5 {
+    /*Bordes*/
+    border-width: 3px;
+    /*Tamano de borde*/
+    border-color: rgb(38, 30, 27);
+    border-style: dotted;
+}
+
+.bloque6 {
+    background-color: rgb(190, 238, 0);
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    /*Alineacion central del texto*/
+}
+
+.bloque6 {
+    /*Bordes*/
+    border-width: 10px;
+    /*Tamano de borde*/
+    border-color: rgb(2, 2, 5);
+    border-style: hidden;
+    /*borde transparente*/
+}
+
+.bloque7 {
+    background-color: rgb(89, 158, 136);
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    /*Alineacion central del texto*/
+}
+
+.bloque7 {
+    /*Bordes*/
+    border-width: 3px;
+    /*Tamano de borde*/
+    border-color: rgb(38, 30, 27);
+    border-style: solid;
+    border-radius: 8px;
+    /*Redondeo de bordes*/
+}
+
+.bloque8 {
+    background-color: rgb(211, 49, 49);
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    /*Alineacion central del texto*/
+}
+
+.bloque8 {
+    /*Bordes*/
+    border-width: 3px;
+    /*Tamano de borde*/
+    border-color: rgb(38, 30, 27);
+    border-style: solid;
+    border-radius: 50%;
+    /*Redondeo de bordes cambia cuando es en porcentaje*/
+}
+
+.bloque9 {
+    background-color: rgb(238, 171, 0);
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    /*Alineacion central del texto*/
+}
+
+.bloque9 {
+    /*Bordes*/
+    border-left: 15px solid red
+}
+
+.bloque10 {
+    background-color: rgb(158, 89, 135);
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    /*Alineacion central del texto*/
+}
+
+.bloque10 {
+    /*Bordes*/
+    border-bottom: 6px solid red;
+}
+
+.bloque11 {
+    background-color: rgb(158, 151, 89);
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    /*Alineacion central del texto*/
+}
+
+.bloque11 {
+    /*Bordes*/
+    border-top: 6px solid red;
+}
+
+.bloque12 {
+    background-color: rgb(190, 181, 162);
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    /*Alineacion central del texto*/
+}
+
+.bloque12 {
+    /*Bordes*/
+    border-top: 5px solid yellow;
+    border-bottom: 3px dashed rgb(90, 18, 93);
+}
+
+.bloque13 {
+    background-color: rgb(222, 53, 35);
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    /*Alineacion central del texto*/
+    /*mesio borde*/
+}
+
+.bloque13 {
+    /*Bordes*/
+    border: 3px solid blue;
+    border-radius: 10px 50px 0 57px;
+    /*Control de bordes resumidos segun las agujas del reloj*/
+}
+
+.bloque14 {
+    background-color: rgb(162, 190, 176);
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    /*Alineacion central del texto*/
+    border-top-right-radius: 20px;
+
+}
+
+.bloque14 {
+    /*Bordes*/
+    border: 5px solid rgb(255, 0, 119);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 2px;
+    border-bottom-right-radius: 10px;
+}

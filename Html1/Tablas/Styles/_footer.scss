@@ -1,0 +1,19 @@
+footer {
+    background-color: rgb(192, 192, 192);
+
+   p {
+    background-color: rgb(214, 179, 91);
+    color: rgb(96, 82, 62);
+    height: 200px;
+
+    &:hover{ //para cambiar color
+        background-color: plum ;
+    }
+   }
+
+   a {
+    &:link{color: red;}
+    &:visited{color: $primary-color;}
+   }
+
+}

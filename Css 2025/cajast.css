@@ -1,0 +1,337 @@
+body {
+    background-color: rgb(202, 187, 252);
+}
+
+
+
+
+.lista {
+    background-color: #a65536a7;
+    list-style: none;
+    display: flex;
+    /*coloca l;a linea horizontal*/
+    gap: 50px;
+    /* separa las palabras*/
+}
+
+
+.lista a {
+    text-decoration: none;
+}
+
+.nav ul li a:hover {
+    background-color: rgba(255, 248, 107, 0.982);
+    /* Cambio de color al pasar el mouse */
+    color: rgb(162, 62, 255);
+    border-radius: 2px;
+    padding: 8px;
+    border-bottom: 1px solid rgb(228, 228, 228);
+
+}
+
+
+
+.flex-container {
+     margin: 10px auto;
+    border: 1px solid black;
+    background: #d81cf5;
+    padding: 20px;
+    display: flex;
+    /*flex-direction: row;         Row: horizonta*/
+    /* flex-wrap: wrap;            Ajusta las cajas para que esten todas dentro*/
+    flex-flow: row wrap;
+    /*Es quien hace ambos ajustes para las caja y se puede anadir REVERSE para que se alien al contrario*/
+    width: 80%;
+    height: 0 auto;
+    justify-content: center;
+    /*centra las cajas en el contenedor*/
+}
+
+
+
+.caja {
+    border: 1px solid rgb(200, 183, 216);
+    background-color: rgb(233, 254, 125);
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    width: 120px;
+    height: 120px;
+    line-height: 120px;
+    text-align: center;
+    margin: 5px;
+}
+
+.contain2 {
+    width: 80%;
+    height: auto;
+    border: 2px solid rgb(32, 25, 10);
+    background-color: rgb(169, 25, 99);
+    padding: 20px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    margin: 5px;
+
+}
+
+.cajaa1 {
+    /*width: 120px;*/
+    width: 25%;
+    height:45%;
+    background-color: #36da9b;
+    border: 13px solid rgb(14, 26, 23);
+    order: 2;
+    flex-grow: 3;
+    text-align: center;
+    line-height: 120px;
+    /*baja el txto al centro  */
+    margin: 15px;
+
+
+}
+
+.cajaa2 {
+    background-color: rgb(0, 119, 255);
+    border: 1px solid #d81cf5;
+    flex-grow: 1;
+    order: 3;
+    margin: 5px;
+    line-height: 120px;
+    text-align: center;
+}
+
+
+.cajaa3 {
+    background-color: rgb(255, 213, 0);
+    border: 5px solid rgb(153, 51, 51);
+    flex-grow: 1;
+    order: 1;
+    margin: 5px;
+    line-height: 120px;
+    text-align: center;
+}
+
+.layout {
+    display: grid;
+    /*Agrupar cajas*/
+    grid-template-columns: auto auto auto;
+    /* ordena q sean 3 columnas con sus dimenciones*/
+    background-color: rgb(255, 157, 127);
+    justify-content: stretch;
+
+    border: 1px solid #2a0230;
+    text-align: center;
+    line-height: 100px;
+    padding: 5%;
+}
+
+.c1 {
+
+    background-color: antiquewhite;
+    flex-grow: 2;
+}
+
+.c2 {
+    background-color: rgb(182, 255, 127);
+    border: 2px solid #081418;
+    grid-column: 2/4;
+
+}
+
+
+.c3 {
+
+    background-color: #e876f9;
+    border: 2px solid #76d4f9;
+
+}
+
+.c4 {
+    grid-row: 1 /span 2;
+    /*Expandir*/
+    background-color: rgb(52, 61, 128);
+    color: aliceblue;
+    border: 3px solid rgb(10, 6, 2);
+}
+
+
+.c5 {
+    background-color: #9276f9;
+    border: 3px solid orange;
+
+
+}
+
+.c6 {
+    grid-column: 1/3;
+    background-color: #128cbd;
+    border: 3px solid;
+    grid-column: 1 / span 3;
+}
+
+
+.c7 {
+
+    background-color: rgb(198, 155, 102);
+    border: 3px solid yellow;
+
+}
+
+
+.c8 {
+
+    background-color: rgb(255, 0, 111);
+    border: 3px solid rgb(76, 118, 12);
+}
+
+.c9 {
+    grid-column: 2/4;
+    background-color: antiquewhite;
+    flex-grow: 2;
+}
+
+.c10 {
+    background-color: rgb(68, 150, 5);
+    border: 2px solid #081418;
+    grid-column: 1 / span 3;
+
+}
+
+.contenido {
+    display: grid;
+    /* funciona con todo los grind*/
+    grid-template-columns: auto auto;
+    grid-template-rows: auto;
+    justify-content: stretch;
+    border: 4px solid rgb(65, 44, 44);
+    margin: 3%;
+    padding: 8%;
+    border: 4px solid yellow;
+    background-color: beige;
+    text-align: center;
+    line-height: 150px;
+}
+
+
+.cc1 {
+    grid-column: 1/ span 4;
+    /*expacion de cuadros horizontalmenet*/
+    background-color: rgb(234, 130, 2);
+
+}
+
+.cc2 {
+    grid-column: 1 / 3;
+    background-color: aquamarine;
+}
+
+
+.cc3 {
+    grid-column: 3/ 5;
+    background-color: #e876f9;
+}
+
+.cc4 {
+    grid-column: 1/ 2;
+    background-color: rgb(52, 61, 128);
+}
+
+.cc5 {
+    grid-column: 2/ 4;
+    background-color: #9276f9;
+}
+
+
+.cc6 {
+    grid-column: 4 / 5;
+    background-color: #39a457;
+}
+
+
+.cc7 {
+    grid-column: 1/3;
+    background-color: rgb(198, 155, 102);
+}
+
+
+.cc8 {
+    grid-column: 3/4;
+    background-color: rgb(255, 0, 111);
+}
+
+.cc9 {
+    color: aliceblue;
+    background-color: rgb(96, 56, 4);
+}
+
+.cc10 {
+    grid-column: 1/2;
+    background-color: rgb(182, 255, 127);
+}
+
+.cc11 {
+    grid-column: 2/ span 3;
+    background-color: rgb(12, 27, 1);
+    color: rgb(255, 255, 255);
+}
+
+.cc12 {
+    grid-column: 1/ span 4;
+    /*expacion de cuadros horizontalmenet*/
+    background-color: rgb(5, 122, 91);
+    color: aliceblue;
+}
+
+.vertical {
+    height: 650px;
+    background-color: hsl(0, 79%, 74%);
+    display: grid;
+    grid-template-areas:'cabecera cabecera ' 
+                        'menu menu '  
+                        'contenido lateral'
+                        'footer footer' ;
+
+    grid-template-rows: 20% 10% auto 10%; /*aqui colocamos el tamano de las cajas*/                       
+    padding: 60px;
+    border: 3px solid gray;
+   
+}
+
+.clase {
+    border: 2px solid rgb(0, 0, 0);
+    text-align: center;
+    color: rgb(159, 5, 5);
+
+    }
+
+.vc1 {
+    grid-area: cabecera ;
+    background-color: rgba(255, 153, 0, 0.793);
+
+}
+
+.vc2 {
+   grid-area: menu ;
+    background-color: #9276f9;
+}
+
+.vc3 {
+    grid-area: contenido ;
+    background-color: #e876f9;
+}
+
+.vc4 {
+  
+    grid-area: lateral ;
+    background-color: aquamarine;
+
+}
+
+
+
+.vc7 {
+ grid-area: footer ;
+    background-color: #eef976;
+    color: #081418;
+}

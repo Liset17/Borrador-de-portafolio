@@ -1,0 +1,185 @@
+body{
+    background-color: rgb(40, 42, 31);
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(211, 220, 204);
+}
+nav{
+    color: rgb(201, 138, 138);
+    font-family:serif;
+    background-color: rgba(202, 221, 208, 0.769);
+    
+}
+
+.bloque1{
+      width: 300px;
+    height: 400px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.667));
+    border-radius: 12px;
+    border-top: 7px solid #172715;
+    background-color: rgba(90, 107, 65, 0.917);
+    text-align: center; /*Alineamiento de txto al ccentro*/
+    margin: auto;/*hara que el bloque se centre horizontalmente*/
+     box-shadow: 0 0px 10px 3px #838383;
+}
+
+.bloque1 img{
+    margin: auto;
+    margin-top: 30px;/*Baja la imagen*/
+    width: 110px;
+    height: 120px;
+    border-radius: 100%;
+    box-shadow: 0 0px 30px 1px #000;
+   
+}
+
+.espacio{
+padding: 80px;
+}
+
+h2{
+    font-size: 18px;
+    font-weight: 130;/*Hacer el texto fino*/
+    letter-spacing: 2px;/*Espacio entre letra*/
+}
+
+
+.bloque1 p{
+    font-size: 13px;/*Hacer letras pequenas*/
+    padding: 25px;
+    background-color: antiquewhite;
+    text-align: justify;/*texto relleno completo*/
+    color: darkslategray;
+}
+
+.box2{
+    width: 300px;
+    height: 400px;
+    padding: 20px;
+    /*Degradado lateral to right o to left tambien to bottom o to top*/
+    background: linear-gradient(to left,transparent 20%, #000a);
+    margin: 0;
+    border-radius: 5px;
+    margin: auto;
+    margin-top: 20px;
+    border-top: 6px solid #274223;
+    text-align: center;
+}
+
+.box2 p{
+        background-color: rgba(142, 136, 136, 0.382);
+        text-align: justify;
+        padding: 20px;
+        font-size: 13px;
+        border-radius: 8px;
+    }
+
+
+img{
+width: 300px;
+height: 400px;
+
+}
+
+.box3 h1{
+    background-color: rgba(20, 45, 10, 0.815);
+    color: aliceblue;
+    text-align: center;
+}
+
+.box3{
+    width: 100%;
+    height: 150px;
+    margin: 20;
+    background-image: url("https://cdn.pixabay.com/photo/2015/11/16/16/41/web-1045994_1280.jpg");
+    background-size: contain;/*contain=Obliga a la img adaptarse*/
+    background-position: center;
+    background-attachment: fixed;
+    }
+
+
+.box4 img{
+width: 90px;
+height: 60px ;
+border-top-left-radius: 10px;
+border-bottom-right-radius: 10px;
+box-shadow: 3px 5px 10px 1px #000;
+padding: 10px;
+margin: auto;
+margin-top: 30px; /*posicion d imagen*/
+}
+
+
+.box4{
+    width: 200px;
+    height: 400px;
+    /*Degradado de forma de radio*/
+    background: radial-gradient(green,#000a);
+    padding: 20px 10px ;
+    border-radius: 12px;
+    border-top: 7px solid #144b0d;
+    background-color: rgba(0, 0, 0, 0.917);
+    text-align: center; /*Alineamiento de txto al ccentro*/
+    width: 300px;
+    margin: auto;    
+    margin-bottom: 30px;
+}
+
+.box4 h3{
+    margin: auto;
+    margin-top: -25px;
+}
+
+.box4 p{
+    
+     background-color: rgba(0, 128, 0, 0.309);
+     padding: 10px;
+     text-align:justify;
+     font-size: 14px;
+     padding: 15px 16px;
+     
+    
+    
+}
+
+
+
+.box5{
+    width: 280px;
+    height: 340px;
+    text-align: center;
+    background-color: #793a3a;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 50px;
+    box-shadow:0px/*sombra derecha*/ 
+     0px/*Siombra de abajo*/
+      40px/*Desenfoque de la sombra*/ 
+      0px /*Expancion de la sombra*/
+    #ffffff;
+    padding: 20px;
+    padding-top: 10px;
+    box-sizing: border-box;/*Fija el tamano real asignado al inicio*/
+    font-family:Arial, Helvetica, sans-serif ;
+}
+
+.box5 h1{
+    text-shadow: 0 0 12px #f88;
+    margin-bottom: 0;
+}
+
+.box5 h3{
+    margin-top: 0;
+    text-shadow: 0 0 5px #f88;    
+}
+
+.box5 p{
+    padding: 10px;
+    background-color: rgba(193, 193, 193, 0.19);
+    border-radius: 10px;
+    list-style: none;
+    text-align: justify;/*texto uniforme de punta a punta*/
+    line-height: 1.4; /*Interlineado*/
+    font-size:  13px; /*Tamano de letra*/
+    text-shadow: 0 0 5px #f88; /*Sombreado de texto*/
+}
+

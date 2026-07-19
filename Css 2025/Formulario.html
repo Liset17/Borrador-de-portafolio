@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina 2 Contatos</title>
+    <link rel="stylesheet" href="formulario.css">
+</head>
+
+<body>
+    <h1>Pagina De Formulario</h1>
+
+    <nav class="menu">   <!--Creamos un Menu-->
+            <ul>
+               <li>
+                <a href="inicio.html">Inicio</a>
+               </li> 
+
+               <li>
+                        <a href="Bordes.html">Bordes</a>
+               </li>
+
+               <li>
+                    <a href="cajast.html">Cajas y sus tamanos</a>
+               </li>
+
+               <li>
+                <a href="carta.html">Carta de preesentacion </a>
+               </li>
+
+               <li>
+                    <a href="Nosotros.html">Nosotros</a>
+               </li>
+
+               <li>
+                <a href="nosotros.html">Reserva con nosotros</a>
+               </li>
+
+               <li>
+                <a href="Mapa.html">Mapa</a>
+               </li>
+               <li>
+                <a href="Formulario.html">Formulario</a>
+            </li>
+            </ul>
+    </nav>
+
+    <h3>Formulario de contacto</h3>
+
+    <!--Para realizar un formulario seria de la sig. manera-->
+    <form>
+        <label>Nombre</label>
+        <input type="text" placeholder="Escribe tu nombre aqui"><br><br />
+
+        <label>Nombre de usuario</label>
+        <input type="text" name="username"><!--Nombre de identificador unico -->
+        <br><br />
+
+        <label>Apellidos</label>
+        <input type="text"><br><br />
+
+        <label>Fecha de cumpleaños</label>
+        <input type="date" required> <!--Requiered se anade a campos que sean oblogatorios--> <br><br />
+
+        <label>Email</label>
+        <input type="email"><br><br />
+
+        <label>Contrasena</label>
+        <input type="password" required><!--Requiered se anade a campos que sean oblogatorios--> <br><br />
+
+<p>Selecciona tu genero</p>
+       <select> 
+            <option value="Hombre">Hombre</option>
+            <option value="Mijer">Mujer</option>
+       </select><br><br />
+
+       <input type="submit" value="Enviar"><!--Boton de enviar-->
+
+       
+        <p>Sexo</p>
+        <label>Mombre</label>
+        <input type="radio"><br><br>
+        <label>Mujer</label>
+        <input type="radio"><br><br>
+
+        <label>¿Eres humano?</label>
+        <input type="checkbox"><br><br>
+
+        <label>Adjunta tu foto de perfil</label>
+        <input type="file">
+
+    </form>
+
+
+    <!--Diseno de inputs-->
+  <div class="separador"><br></div><!--Este es para Separar los cuadros tipo <br> -->
+  
+<!--BLOQUE 1-->
+<div class="caja1">
+<input placeholder="email">
+<input placeholder="password">
+</div> <!--Ctrl+alt + tecla abajo para copiar lo mismo en varias lineas-->
+
+<!--SEPARADOR-->
+<div class="separador"><br></div><!--Este es para Separar los cuadros tipo <br> -->
+
+<!--BLOQUE 2-->
+<div class=" caja2">
+    <input placeholder="email"> 
+    <input placeholder="password">
+</div> <br><!--Ctrl+alt + tecla abajo para copiar lo mismo en varias lineas-->
+
+<!--SEPARADOR-->
+<div class="separador"></div>
+
+<!--BLOQUE 3-->
+<div class=" caja3">
+    <input placeholder="email">
+<input placeholder="password">
+</div> <!--Ctrl+alt + tecla abajo para copiar lo mismo en varias lineas-->
+
+
+
+
+</body>
+
+</html>
